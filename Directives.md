@@ -14,4 +14,4 @@ Usage:
 <div lazy-load callback="getData()"></div>
 ```
 
-Where `getData` is come controller function that fetches content via ajax.
+Where `getData` is some controller function that fetches content via ajax.
